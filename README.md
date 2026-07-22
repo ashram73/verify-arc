@@ -2,13 +2,13 @@
 
 A step-by-step guide to verifying your Foundry contracts on [ArcScan](https://testnet.arcscan.app), including the part that actually costs people time: getting the constructor arguments right.
 
-> Written while verifying eight contracts on Arc Testnet — a factory, an AMM, a Pyth-settled contest, and a full UMA Optimistic Oracle stack. Every example below is a command that worked.
+> Written while verifying eight contracts on Arc Testnet a factory, an AMM, a Pyth-settled contest, and a full UMA Optimistic Oracle stack. Every example below is a command that worked.
 
 ---
 
 ## Why bother
 
-An unverified contract is a wall of hex. Nobody can read what it does, nobody can call it from the explorer, and any claim you make about it is unfalsifiable. If your project's pitch involves the word *trustless*, verification isn't optional — it's the part that makes the claim checkable.
+An unverified contract is a wall of hex. Nobody can read what it does, nobody can call it from the explorer, and any claim you make about it is unfalsifiable. If your project's pitch involves the word *trustless*, verification isn't optional it's the part that makes the claim checkable.
 
 It also takes about two minutes per contract once you know the shape of the command.
 
@@ -18,7 +18,7 @@ It also takes about two minutes per contract once you know the shape of the comm
 
 You need three things:
 
-1. **Foundry installed**, and the source tree you deployed from. Verification recompiles your source and compares the bytecode, so it has to be the *same* source — same compiler version, same optimizer settings.
+1. **Foundry installed**, and the source tree you deployed from. Verification recompiles your source and compares the bytecode, so it has to be the *same* source same compiler version, same optimizer settings.
 2. **The deployed address.**
 3. **The constructor arguments you passed at deploy time.** Exactly. This is where most failures come from, and the rest of this guide is mostly about getting them right.
 
@@ -229,6 +229,3 @@ It fills in the verifier, URL and chain id, encodes the arguments, and prints th
 
 One more Arc-specific note, since it bites people one step earlier: `forge script` deploys to Arc need `--skip-simulation`. Nothing to do with verification, but if you're reading this you probably just hit it.
 
-## License
-
-MIT — copy, adapt, ship.
