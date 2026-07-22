@@ -30,7 +30,7 @@ source ~/.bashrc
 
 ---
 
-## Step 1 — The base command
+## Step 1 The base command
 
 ArcScan runs on Blockscout, so you point Foundry at the Blockscout verifier:
 
@@ -65,7 +65,7 @@ forge verify-contract \
 
 ---
 
-## Step 2 — Find your constructor arguments
+## Step 2 Find your constructor arguments
 
 Most contracts do take arguments. Before you can encode them, you need to know what they are:
 
@@ -92,7 +92,7 @@ Reading them off-chain is the reliable move. Memory is not.
 
 ---
 
-## Step 3 — Encode the arguments
+## Step 3 Encode the arguments
 
 Foundry wants them ABI-encoded. `cast abi-encode` does that, and you can inline it directly into the verify command:
 
@@ -123,7 +123,7 @@ Two rules worth internalising:
 
 ---
 
-## Step 4 — Run it
+## Step 4 Run it
 
 Put it together:
 
@@ -150,7 +150,7 @@ Submitted contract for verification:
 
 ---
 
-## Step 5 — Confirm it actually landed
+## Step 5 Confirm it actually landed
 
 `Response: OK` means *submitted*, not *verified*. Open the URL and look at the **Contract** tab. You should see your Solidity source and a green check. If you still see raw bytecode, it failed — see below.
 
